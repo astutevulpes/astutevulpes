@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="./ce34587a-d439-4aea-a11a-aa84f8967e70.png" alt="astutevulpes banner" width="100%" />
+</div>
 
 <div align="center">
 
