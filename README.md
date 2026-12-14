@@ -57,7 +57,7 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=astutevulpes&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=astutevulpes&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+<img src="https://streak-stats.demolab.com?user=astutevulpes&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
